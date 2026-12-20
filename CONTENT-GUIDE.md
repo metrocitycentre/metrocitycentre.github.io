@@ -37,3 +37,15 @@ The home page automatically displays up to three of the newest items from `conte
 When adding a new public page, also update `sitemap.xml`. The repository's `404.html` provides a friendly fallback for missing pages.
 
 The footer is currently duplicated in static HTML pages. When the number of pages grows substantially, consider moving to a static-site generator such as Jekyll or Eleventy for shared templates; for now, the site remains dependency-free.
+
+## Building collections
+
+Edit `content/collections.json` to add or change collections. Each collection gets its own page under `projects/<collection-slug>/`. The main Building Collection page lists **collections**, not individual BATs. The Series A page currently renders `content/projects.json`; as additional collections are introduced, add a `collection` field to each project and filter per collection to avoid cross-listing.
+
+## Support portal
+
+`/support/` reads public open issues from the website repository using GitHub's public API and provides client-side search and pagination for the first 100 open issues. The three-step request wizard opens GitHub's prefilled New Issue form; users must sign in to GitHub and explicitly submit. The future Cloudflare Worker integration will replace this submission destination. No request data is stored by this static site.
+
+## Future editing model
+
+Keep short catalogue metadata in JSON. For longer descriptions and Simtropolis-ready release notes, introduce one Markdown file per building, e.g. `content/buildings/global-television.md`, with fields for version, description, dependencies, installation, credits and changelog. Use a build-time renderer before relying on Markdown for public pages; plain GitHub Pages HTML does not automatically render arbitrary Markdown files into existing pages.
