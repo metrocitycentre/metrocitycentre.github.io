@@ -23,3 +23,17 @@ A city or project can later have its own folder and `index.html` page. Set its `
 ## Media
 
 Put new screenshots under `assets/projects/<project-slug>/` and reference their site path in the project's `image` field. Keep filenames lowercase and use WebP where possible.
+
+## Home page updates
+
+The home page automatically displays up to three of the newest items from `content/news.json` (sorted by date). A real article should have a dedicated page, then its `url` field should point there. Avoid announcing releases before packages are verified.
+
+## Existing editorial pages
+
+- `region/downtown-city-centre/index.html` — fictional city profile.
+- `news/website-launch/index.html` — real development announcement.
+- `site-map/index.html` — site navigation index.
+
+When adding a new public page, also update `sitemap.xml`. The repository's `404.html` provides a friendly fallback for missing pages.
+
+The footer is currently duplicated in static HTML pages. When the number of pages grows substantially, consider moving to a static-site generator such as Jekyll or Eleventy for shared templates; for now, the site remains dependency-free.
