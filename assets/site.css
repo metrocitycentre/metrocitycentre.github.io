@@ -119,3 +119,11 @@
 .civic-hero-inner{z-index:3}.civic-hero-copy{max-width:490px;text-shadow:0 2px 7px #001b35aa}.civic-hero-copy h1{max-width:460px}
 .hero-dots{align-items:center}.hero-dots button{appearance:none;border:0;width:13px;height:13px;padding:0;border-radius:50%;background:#fff;cursor:pointer;opacity:.85}.hero-dots button.selected{background:#72e23b;opacity:1}.hero-dots button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media(max-width:700px){.hero-chevron{width:115%!important;background:linear-gradient(90deg,rgba(3,25,62,.91),rgba(5,39,82,.65))!important;clip-path:polygon(0 0,90% 0,75% 100%,0 100%)!important}.civic-hero-copy{max-width:90%}.civic-hero-scene{background-position:58% center!important}}
+
+/* Stable homepage carousel geometry: slide copy must never resize the hero. */
+.home-page .civic-hero{height:400px;min-height:400px;max-height:400px}
+.home-page .civic-hero-inner{height:100%;min-height:0}
+.home-page .civic-hero-copy{max-height:100%;overflow-y:auto;scrollbar-width:thin;padding-top:24px;padding-bottom:48px}
+.home-page .civic-hero-scene,.home-page .hero-chevron{height:100%}
+@media(max-width:700px){.home-page .civic-hero{height:470px;min-height:470px;max-height:470px}.home-page .civic-hero-inner{height:100%;min-height:0}.home-page .civic-hero-copy{padding-top:20px;padding-bottom:55px}}
+@media(max-width:420px){.home-page .civic-hero{height:500px;min-height:500px;max-height:500px}}
