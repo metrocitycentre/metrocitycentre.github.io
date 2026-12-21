@@ -103,7 +103,7 @@
 @media(max-width:700px){.civic-footer-skyline{width:55%;height:40px;opacity:.35}}
 
 /* Approved photographic hero: uploaded to repository branding assets */
-.civic-hero-scene{background:#16466c url('/assets/branding/metrocitycentre-hero-reference.webp') center 48% / cover no-repeat !important}
+.civic-hero-scene{background-color:#16466c!important;background-position:center center;background-size:cover;background-repeat:no-repeat}
 .civic-hero-scene:before,.civic-hero-scene:after{display:none !important}
 @media(max-width:700px){.civic-hero-scene{background-position:58% center;opacity:.58}}
 
@@ -132,7 +132,7 @@
 .home-page .civic-hero{height:510px!important;min-height:510px!important;max-height:none!important}
 .home-page .civic-hero-inner{height:100%;min-height:0!important;align-items:center}
 .home-page .civic-hero-copy{max-height:none!important;overflow:visible!important;padding:34px 0 52px!important}
-.home-page .civic-hero-scene{background-color:#123d62!important;background-size:contain!important;background-position:center center!important;background-repeat:no-repeat!important}
+.home-page .civic-hero-scene{background-color:#123d62!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
 .home-page .hero-chevron{height:100%}
 @media(max-width:700px){.home-page .civic-hero{height:560px!important;min-height:560px!important}.home-page .civic-hero-copy{padding:24px 0 65px!important}.home-page .civic-hero-scene{background-size:cover!important}}
 @media(max-width:420px){.home-page .civic-hero{height:590px!important;min-height:590px!important}}
