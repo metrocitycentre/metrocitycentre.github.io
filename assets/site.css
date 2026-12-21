@@ -274,3 +274,6 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 .kb-grid .panel:hover{box-shadow:0 8px 22px #092e511c}
 @media(max-width:850px){.section-page--support .support-three-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.section-page--support .support-three-tiles,.faq-index,.kb-grid{grid-template-columns:1fr}}
+
+/* Dedicated Support Services dusk panorama; other section banners remain unchanged. */
+.section-page--support .section-banner{background-image:url('/assets/branding/support-services-dusk.png');background-position:center 53%}
