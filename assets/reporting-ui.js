@@ -3,7 +3,7 @@
 const api=window.MCCReporting,dialog=document.querySelector('#report-dialog');if(!api||!dialog)return;
 const $=id=>document.getElementById(id);
 const form=$('report-form'),submit=$('report-submit'),open=$('open-report'),close=$('report-close'),feedback=$('report-feedback'),turnstileHost=$('report-turnstile'),trackForm=$('report-track-form'),trackResult=$('report-track-result');
-let enabled=false,widgetId=null,sitekey=null,turnstileToken='',turnstileScript=null;
+let enabled=false,serviceReady=false,widgetId=null,sitekey=null,turnstileToken='',turnstileScript=null;
 function message(text,kind='info'){feedback.textContent=text;feedback.dataset.kind=kind}
 function setReady(value){enabled=Boolean(value);submit.disabled=!enabled}
 function configKey(config){return config?.turnstile_site_key||config?.turnstile?.site_key||config?.turnstile?.siteKey||null}
@@ -22,7 +22,7 @@ sitekey=configKey(config);
 if(!sitekey){message('Reporting is not ready: CAPTCHA configuration is missing.','warning');return}
 const turnstile=await loadTurnstile(sitekey);
 widgetId=turnstile.render(turnstileHost,{sitekey,callback:token=>{turnstileToken=token},'expired-callback':()=>{turnstileToken=''},'error-callback':()=>{turnstileToken='';setReady(false);message('CAPTCHA could not be verified. Please retry.','warning')}});
-setReady(true);message('Reporting is available. Complete the form and CAPTCHA to submit.')
+serviceReady=true;setReady(true);message('Reporting is available. Complete the form and CAPTCHA to submit.')
 }catch(error){setReady(false);message(error.message||'Reporting is currently unavailable.','warning')}
 }
 open?.addEventListener('click',()=>{dialog.showModal();if(!dialog.dataset.initialized){dialog.dataset.initialized='true';initialize()}});
@@ -39,7 +39,7 @@ if(typeof tracking!=='string'||!tracking.trim())throw Error('The server did not 
 $('report-result').hidden=false;$('report-tracking-id').textContent=tracking;$('report-tracking-link').href='/support/?tracking_id='+encodeURIComponent(tracking)+'#track-report';
 message('Report received. Confirm the email we send you before a GitHub issue can be created.','success');form.reset();turnstileToken='';if(window.turnstile&&widgetId!==null)window.turnstile.reset(widgetId);
 }catch(error){message(error.status===429?'Rate limit reached. Please wait before trying again.':error.message,'error');turnstileToken='';if(window.turnstile&&widgetId!==null)window.turnstile.reset(widgetId)}
-finally{setReady(enabled||false)}
+finally{setReady(serviceReady)}
 });
 trackForm?.addEventListener('submit',async event=>{event.preventDefault();const id=$('tracking-id').value.trim();if(!id)return;trackResult.textContent='Checking report status…';try{const result=await api.track(id);const state=result.status||result.state||'Pending';trackResult.textContent='Tracking '+id+': '+state+(result.message?' — '+result.message:'')}catch(error){trackResult.textContent=error.message}});
 const initial=new URLSearchParams(location.search).get('tracking_id');if(initial&&initial.length<200){$('tracking-id').value=initial}
