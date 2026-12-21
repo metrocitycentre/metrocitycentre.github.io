@@ -84,3 +84,16 @@
 @media(max-width:1000px){.civic-shortcut{gap:8px;padding:16px 10px}.shortcut-symbol{min-width:48px;font-size:2.4rem}.shortcut-symbol b{font-size:2rem}.civic-shortcut strong{font-size:1rem}.civic-shortcut small{font-size:.78rem}.civic-content-grid{grid-template-columns:1fr}.civic-news{min-height:210px}}
 @media(max-width:700px){.civic-hero,.civic-hero-inner{min-height:410px}.civic-hero-copy{max-width:90%;padding:32px 0 60px}.civic-hero-scene{left:10%;opacity:.48}.hero-chevron{width:115%;clip-path:polygon(0 0,90% 0,75% 100%,0 100%)}.civic-hero h1{font-size:2.4rem}.civic-hero p{font-size:1.12rem}.civic-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}.civic-shortcut:nth-child(2):after{display:none}.civic-shortcut{min-height:95px}.civic-feature{grid-template-columns:1fr}.civic-feature-image{height:240px}.civic-footer-row{flex-direction:column;align-items:flex-start;padding:20px 0;gap:15px}.civic-footer-row nav{flex-wrap:wrap;gap:10px}.civic-footer-row nav a{padding:0 10px}.civic-footer-skyline{opacity:.3;width:70%}}
 @media(max-width:420px){.civic-shortcuts{grid-template-columns:1fr}.civic-shortcut:after{display:none}.civic-shortcut{min-height:75px}.civic-hero h1{font-size:2rem}.civic-hero .button{font-size:.86rem;padding:10px}.civic-feature .feature-actions{flex-direction:column;align-items:stretch}}
+
+/* Civic homepage final graphic polish */
+.civic-footer-skyline{right:0;bottom:0;width:min(620px,45%);height:95px;background:transparent url('/assets/branding/civic-footer-skyline.svg') right bottom / contain no-repeat;clip-path:none;opacity:1}
+.civic-home-footer:after{display:none}
+.civic-shortcut .shortcut-symbol{line-height:1;text-shadow:none;flex:0 0 58px;min-width:0}
+.civic-shortcut .shortcut-symbol svg{display:block;width:54px;height:54px;overflow:visible}
+.civic-shortcut small{font-size:clamp(.72rem,.9vw,.88rem);line-height:1.3}
+.civic-shortcut{gap:13px;padding:17px 12px}
+.civic-shortcut strong{white-space:nowrap;font-size:clamp(.9rem,1.18vw,1.2rem)}
+.civic-hero-scene{background:linear-gradient(125deg,#37688c,#89cce8 45%,#a9c3c1 70%,#366b83)}
+.civic-hero-scene:before{background:linear-gradient(0deg,#13537b 0%,transparent 27%),repeating-linear-gradient(90deg,transparent 0 48px,#ffffff12 49px 50px)}
+@media(max-width:1000px){.civic-shortcut strong{white-space:normal}.civic-shortcut .shortcut-symbol{flex-basis:43px}.civic-shortcut .shortcut-symbol svg{width:42px;height:42px}}
+@media(max-width:700px){.civic-footer-skyline{width:80%;opacity:.35}}
