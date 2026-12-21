@@ -254,3 +254,23 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 #support-faq summary{cursor:pointer;font-weight:700;color:#123b5e}
 #support-faq details p{padding:8px 0 0;color:var(--muted)}
 @media(max-width:650px){.section-page--support .support-two-tiles{grid-template-columns:1fr}.issue-table-head{display:none}.issue-table-row{grid-template-columns:1fr;gap:7px}.issue-date{order:2}.issue-project-badge{order:1}}
+
+/* Support resources and FAQ index */
+.section-page--support .support-three-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+.section-page--support .support-three-tiles .section-tile-image{height:150px}
+.support-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:14px}
+.support-toolbar h2{margin-right:auto}
+.support-toolbar label{display:flex;flex-direction:column;gap:5px;font-size:.8rem}
+.support-toolbar select{min-width:160px;max-width:230px;border:1px solid #c5d6e2;background:white;border-radius:5px;padding:10px;color:#163a59}
+.faq-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:24px}
+.faq-index a{background:#fff;border-left:4px solid var(--blue);padding:11px 15px;font-weight:700;border-radius:4px}
+.faq-index a:hover{background:#e5f3fb}
+.faq-topic details{background:white;border-bottom:1px solid #dce7ef;padding:16px 19px}
+.faq-topic details:first-of-type{border-radius:6px 6px 0 0}
+.faq-topic summary{cursor:pointer;color:#123b5e;font-weight:700}
+.faq-topic details p{color:var(--muted);margin-bottom:0}
+.kb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.kb-grid .panel{display:block}
+.kb-grid .panel:hover{box-shadow:0 8px 22px #092e511c}
+@media(max-width:850px){.section-page--support .support-three-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.section-page--support .support-three-tiles,.faq-index,.kb-grid{grid-template-columns:1fr}}
