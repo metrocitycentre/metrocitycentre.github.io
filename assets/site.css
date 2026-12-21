@@ -106,3 +106,8 @@
 .civic-hero-scene{background:#16466c url('/assets/branding/metrocitycentre-hero-reference.webp') center 48% / cover no-repeat !important}
 .civic-hero-scene:before,.civic-hero-scene:after{display:none !important}
 @media(max-width:700px){.civic-hero-scene{background-position:58% center;opacity:.58}}
+
+/* Final homepage cleanup: photograph only; no generated skyline or footer illustration. */
+.civic-hero-scene .hero-cityline,.civic-hero-scene .hero-water{display:none!important}
+.civic-home-footer .civic-footer-skyline{display:none!important}
+.civic-home-footer::before,.civic-home-footer::after{content:none!important;display:none!important}
