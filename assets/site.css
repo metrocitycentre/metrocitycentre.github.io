@@ -136,3 +136,15 @@
 .home-page .hero-chevron{height:100%}
 @media(max-width:700px){.home-page .civic-hero{height:560px!important;min-height:560px!important}.home-page .civic-hero-copy{padding:24px 0 65px!important}.home-page .civic-hero-scene{background-size:cover!important}}
 @media(max-width:420px){.home-page .civic-hero{height:590px!important;min-height:590px!important}}
+
+/* Shared masthead quick links and unified footer */
+.header-quicklinks{display:flex;align-items:center;gap:24px;margin-left:auto;white-space:nowrap}
+.header-quicklinks a{display:inline-flex;align-items:center;gap:7px;font-weight:750;font-size:.92rem;color:#0a2850}
+.header-quicklinks a span{font-size:1.45rem;line-height:1;color:#0879c6}
+.header-quicklinks a:hover{color:#0879c6}
+.masthead .topbar-light{gap:22px}
+.masthead .topbar-light .jurisdiction{flex-shrink:0}
+.footer:before{display:none!important}
+@media(max-width:1100px){.header-quicklinks{gap:12px}.header-quicklinks a{font-size:.8rem}.header-quicklinks a span{font-size:1.15rem}.masthead .topbar-light{gap:12px}}
+@media(max-width:850px){.header-quicklinks{gap:14px}.header-quicklinks a{font-size:0}.header-quicklinks a span{font-size:1.5rem}.masthead .topbar-light{gap:16px}}
+@media(max-width:600px){.header-quicklinks{margin-left:auto;gap:9px}.header-quicklinks a span{font-size:1.15rem}.masthead .menu-toggle{margin-left:0}}
