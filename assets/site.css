@@ -127,3 +127,12 @@
 .home-page .civic-hero-scene,.home-page .hero-chevron{height:100%}
 @media(max-width:700px){.home-page .civic-hero{height:470px;min-height:470px;max-height:470px}.home-page .civic-hero-inner{height:100%;min-height:0}.home-page .civic-hero-copy{padding-top:20px;padding-bottom:55px}}
 @media(max-width:420px){.home-page .civic-hero{height:500px;min-height:500px;max-height:500px}}
+
+/* Four-season carousel: fixed frame, full copy, no internal scrollbar or image crop. */
+.home-page .civic-hero{height:510px!important;min-height:510px!important;max-height:none!important}
+.home-page .civic-hero-inner{height:100%;min-height:0!important;align-items:center}
+.home-page .civic-hero-copy{max-height:none!important;overflow:visible!important;padding:34px 0 52px!important}
+.home-page .civic-hero-scene{background-color:#123d62!important;background-size:contain!important;background-position:center center!important;background-repeat:no-repeat!important}
+.home-page .hero-chevron{height:100%}
+@media(max-width:700px){.home-page .civic-hero{height:560px!important;min-height:560px!important}.home-page .civic-hero-copy{padding:24px 0 65px!important}.home-page .civic-hero-scene{background-size:cover!important}}
+@media(max-width:420px){.home-page .civic-hero{height:590px!important;min-height:590px!important}}
