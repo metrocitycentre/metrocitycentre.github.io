@@ -101,3 +101,8 @@
 /* Footer skyline should be decorative, not dominant */
 .civic-footer-skyline{height:52px;width:min(510px,38%);bottom:0;opacity:.75;pointer-events:none}
 @media(max-width:700px){.civic-footer-skyline{width:55%;height:40px;opacity:.35}}
+
+/* Approved photographic hero: uploaded to repository branding assets */
+.civic-hero-scene{background:#16466c url('/assets/branding/metrocitycentre-hero-reference.webp') center 48% / cover no-repeat !important}
+.civic-hero-scene:before,.civic-hero-scene:after{display:none !important}
+@media(max-width:700px){.civic-hero-scene{background-position:58% center;opacity:.58}}
