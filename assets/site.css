@@ -318,3 +318,24 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 .issue-list-status{justify-self:start;white-space:nowrap;padding:5px 9px;font-size:.76rem}
 .issue-list-status .ticket-status-logo{width:17px;height:17px}
 @media(max-width:650px){.issue-table-row{grid-template-columns:1fr}.issue-list-status{order:3}}
+
+
+/* Reporting service form: retain the Metropolitan modal theme */
+#report-dialog{max-height:min(90vh,850px);overflow-y:auto}
+#report-dialog #report-form{display:flex;flex-direction:column;gap:10px;padding:16px 25px 22px}
+#report-dialog #report-form label{font-weight:750;color:#153e5f;font-size:.88rem}
+#report-dialog #report-form input,#report-dialog #report-form select,#report-dialog #report-form textarea{width:100%;max-width:100%;border:1px solid #b8cbd9;border-radius:5px;padding:10px 12px;background:#fff;color:#153e5f}
+#report-dialog #report-form input:focus-visible,#report-dialog #report-form select:focus-visible,#report-dialog #report-form textarea:focus-visible{outline:2px solid #168bc4;outline-offset:1px}
+#report-feedback{padding:11px 14px;border-left:4px solid #0d80bd;background:#edf6fc;margin:0 0 8px;font-size:.89rem}
+#report-feedback[data-kind="warning"],#report-feedback[data-kind="error"]{border-left-color:#d78d35;background:#fff7e9}
+#report-feedback[data-kind="success"]{border-left-color:#2e9b65;background:#effaf3}
+#report-result{border:1px solid #7fbe9c;background:#effaf3;border-radius:7px;padding:15px}
+#report-result[hidden]{display:none}
+#report-result p{margin:9px 0}
+#report-turnstile{min-height:58px}
+#report-submit:disabled{opacity:.55;cursor:not-allowed}
+.report-track-form{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 25px;padding:14px;background:#e9f2f8;border-radius:7px}
+.report-track-form label{font-weight:800;font-size:.87rem}
+.report-track-form input{min-width:170px;flex:1;border:1px solid #b8cbd9;border-radius:5px;padding:9px 12px}
+#report-track-result{flex-basis:100%;margin:0;font-size:.88rem}
+@media(max-width:600px){#report-dialog #report-form{padding:15px}}
