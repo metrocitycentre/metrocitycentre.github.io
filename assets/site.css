@@ -204,3 +204,37 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 @media(max-width:1000px){.section-layout{grid-template-columns:minmax(0,1fr) 230px;gap:22px}.section-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.section-banner{height:260px}.section-banner-inner{padding-bottom:25px}.section-banner-kicker{font-size:.6rem}.section-layout{display:flex;flex-direction:column;padding-top:30px}.section-aside{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.section-sidebox{margin-bottom:0}}
 @media(max-width:520px){.section-banner{height:235px}.section-banner h1{font-size:2.45rem}.section-tiles{grid-template-columns:1fr}.section-tile{min-height:155px}.section-aside{grid-template-columns:1fr}}
+
+
+/* Photo-led section tiles and cinematic building collection cards */
+.section-photo-tile{padding:0;overflow:hidden;border-top:0;min-height:0;display:flex;flex-direction:column}
+.section-tile-image{display:block;width:100%;height:145px;overflow:hidden;background:#164268}
+.section-tile-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s}
+.section-photo-tile:hover .section-tile-image img{transform:scale(1.045)}
+.section-tile-body{position:relative;display:block;flex:1;padding:19px 18px 35px}
+.section-tile-body h3{margin:0 0 9px;font-size:1.1rem}
+.section-tile-body p{margin:0;color:var(--muted);font-size:.87rem}
+.section-tile-body .section-tile-arrow{right:17px;bottom:9px}
+.section-page--projects .section-tiles{grid-template-columns:1fr}
+.section-page--projects .section-photo-tile{display:grid;grid-template-columns:48% 52%;min-height:205px}
+.section-page--projects .section-tile-image{height:100%;min-height:205px}
+.section-page--projects .section-tile-body{padding:30px 30px 40px;display:flex;flex-direction:column;justify-content:center}
+.section-page--projects .section-tile-body h3{font-size:1.4rem}
+.photo-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.photo-collection-grid--wide{grid-template-columns:1fr}
+.photo-collection-card{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden;box-shadow:0 7px 20px #0c2d4b12}
+.photo-collection-visual{position:relative;height:155px;background:#123e61;overflow:hidden}
+.photo-collection-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.photo-collection-visual:has(h3):after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(transparent,rgba(3,20,42,.86))}
+.photo-collection-visual h3{position:absolute;z-index:1;bottom:17px;left:22px;right:22px;color:white;font-size:1.55rem;line-height:1.18;margin:0;text-shadow:0 2px 7px #071c35}
+.photo-collection-body{padding:19px 20px 23px}
+.photo-collection-body h3{font-size:1.1rem;line-height:1.25;margin:0 0 8px;color:#092d53}
+.photo-collection-body p{font-size:.91rem;color:var(--muted);margin:8px 0 14px}
+.photo-collection-body time{font-size:.78rem;color:#617488}
+.photo-collection-body .collection-status{font-weight:700;color:#23729a;font-size:.83rem}
+.photo-collection-grid--wide .photo-collection-visual{height:265px}
+.photo-collection-grid--wide .photo-collection-visual h3{font-size:clamp(1.55rem,3vw,2.35rem);bottom:23px;left:27px}
+.photo-collection-grid--wide .photo-collection-body{padding:22px 27px 26px}
+.photo-collection-grid--wide .photo-collection-body p{font-size:1rem}
+@media(max-width:900px){.photo-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-collection-grid--wide{grid-template-columns:1fr}}
+@media(max-width:600px){.photo-collection-grid{grid-template-columns:1fr}.section-page--projects .section-photo-tile{display:flex}.section-page--projects .section-tile-image{height:180px;min-height:0}.section-page--projects .section-tile-body{padding:22px 20px 38px}.photo-collection-grid--wide .photo-collection-visual{height:210px}}
