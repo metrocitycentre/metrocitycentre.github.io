@@ -97,3 +97,7 @@
 .civic-hero-scene:before{background:linear-gradient(0deg,#13537b 0%,transparent 27%),repeating-linear-gradient(90deg,transparent 0 48px,#ffffff12 49px 50px)}
 @media(max-width:1000px){.civic-shortcut strong{white-space:normal}.civic-shortcut .shortcut-symbol{flex-basis:43px}.civic-shortcut .shortcut-symbol svg{width:42px;height:42px}}
 @media(max-width:700px){.civic-footer-skyline{width:80%;opacity:.35}}
+
+/* Footer skyline should be decorative, not dominant */
+.civic-footer-skyline{height:52px;width:min(510px,38%);bottom:0;opacity:.75;pointer-events:none}
+@media(max-width:700px){.civic-footer-skyline{width:55%;height:40px;opacity:.35}}
