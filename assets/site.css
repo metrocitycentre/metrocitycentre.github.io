@@ -277,3 +277,38 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 
 /* Dedicated Support Services dusk panorama; other section banners remain unchanged. */
 .section-page--support .section-banner{background-image:url('/assets/branding/support-services-dusk.png');background-position:center 53%}
+
+
+/* On-site issue details: accessible branded read-only ticket dialog */
+.ticket-dialog{width:min(790px,calc(100vw - 28px));max-height:min(90vh,960px);padding:0;border:0;border-radius:12px;background:#fff;color:#14344f;box-shadow:0 22px 90px #03162c70;overflow:hidden}
+.ticket-dialog::backdrop{background:rgba(3,18,38,.72);backdrop-filter:blur(4px)}
+.ticket-shell{display:flex;flex-direction:column;max-height:min(90vh,960px)}
+.ticket-header{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#092c50;color:#fff;padding:17px 25px;border-bottom:4px solid #73d34e}
+.ticket-header-brand{display:flex;align-items:center;gap:12px;font-size:.86rem;font-weight:850;letter-spacing:.07em;line-height:1.15}
+.ticket-header-brand small{font-size:.68rem;letter-spacing:.15em;color:#c7dbe9}
+.ticket-brand-logo{width:37px;height:37px;object-fit:contain;filter:brightness(0) invert(1)}
+.ticket-close{background:transparent;color:#fff;border:1px solid #ffffff70;border-radius:50%;width:34px;height:34px;font-size:1.5rem;cursor:pointer;line-height:1}
+.ticket-close:hover{background:#ffffff22}
+.ticket-content{padding:28px 30px;overflow-y:auto;overscroll-behavior:contain;min-height:0}
+.ticket-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ticket-repo{font-size:.79rem;font-weight:800;color:#386783;overflow-wrap:anywhere}
+.ticket-status{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 12px;color:white;font-weight:800;font-size:.83rem}
+.ticket-status--open{background:#18875a}.ticket-status--closed{background:#7656a5}
+.ticket-status-logo{height:21px;width:21px;object-fit:contain;filter:brightness(0) invert(1)}
+.ticket-title{font-size:clamp(1.4rem,3vw,2rem);line-height:1.15;margin:13px 0 22px;color:#092c50}
+.ticket-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:0 0 22px;padding:20px;border-radius:8px;background:#eef5f9}
+.ticket-fact dt{font-size:.75rem;color:#5c7385;margin-bottom:5px;font-weight:700}
+.ticket-fact dd{margin:0;font-size:.94rem;font-weight:750;overflow-wrap:anywhere}
+.ticket-labels{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.ticket-label{border:1px solid #c9d7e1;border-radius:4px;padding:5px 9px;font-size:.75rem;font-weight:700}
+.ticket-section{border-top:1px solid #d9e5ed;padding:19px 0}
+.ticket-section h3{font-size:1.08rem;color:#092c50;margin:0 0 14px}
+.ticket-paragraph{font-size:.93rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin:0 0 13px}
+.ticket-muted{color:#657b8c;font-size:.89rem}
+.ticket-activity-entry{padding:14px 0 14px 17px;border-left:3px solid #8bbbd3;margin:0 0 10px;background:linear-gradient(90deg,#f2f8fb,transparent)}
+.ticket-activity-meta{font-size:.76rem;font-weight:800;color:#356481;margin-bottom:8px}
+.ticket-activity-entry .ticket-paragraph{margin-bottom:0}
+.ticket-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#eef5f9;padding:15px 25px;border-top:1px solid #d3e2ed}
+.ticket-footer span{font-size:.76rem;color:#5c7385}
+.issue-table-row a{cursor:pointer}
+@media(max-width:600px){.ticket-dialog{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}.ticket-shell{max-height:100dvh;height:100dvh}.ticket-header{padding:15px 17px}.ticket-content{padding:22px 18px}.ticket-facts{padding:16px;gap:12px}.ticket-footer{padding:12px 17px}}
