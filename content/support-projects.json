@@ -1,0 +1,57 @@
+{
+  "_comment": "Public-facing project labels and target repository IDs. Repo names are immutable routing identifiers; labels are editable. Backend MUST validate and authorize the repository before creating issues. This file does not configure the backend.",
+  "projects": [
+    {
+      "repo": "metrocitycentre.github.io",
+      "name": "METROCITYCENTRE Website"
+    },
+    {
+      "repo": "SC4IconStudio",
+      "name": "SC4 Icon Studio"
+    },
+    {
+      "repo": "SC4SubmenuManager",
+      "name": "SC4 Submenu Manager"
+    },
+    {
+      "repo": "metrocitycentre-reporting-service",
+      "name": "METROCITYCENTRE Reporting Service"
+    },
+    {
+      "repo": "collection-raymond-moriyama-series-a",
+      "name": "Raymond Moriyama — Series A"
+    },
+    {
+      "repo": "collection-raymond-moriyama-series-b",
+      "name": "Raymond Moriyama — Series B"
+    },
+    {
+      "repo": "collection-toronto-megacity-management",
+      "name": "Toronto Megacity Management"
+    },
+    {
+      "repo": "collection-toronto-media",
+      "name": "Toronto Media"
+    },
+    {
+      "repo": "collection-toronto-landmark",
+      "name": "Toronto Landmarks"
+    },
+    {
+      "repo": "collection-toronto-civic",
+      "name": "Toronto Civic Buildings"
+    },
+    {
+      "repo": "collection-scarborough",
+      "name": "Scarborough Collection"
+    },
+    {
+      "repo": "collection-education",
+      "name": "Education Collection"
+    },
+    {
+      "repo": "collection-personal",
+      "name": "Personal Collection"
+    }
+  ]
+}
