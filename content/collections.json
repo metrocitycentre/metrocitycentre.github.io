@@ -2,9 +2,11 @@
   {
     "slug": "raymond-moriyama-series-a",
     "name": "Raymond Moriyama Collection — Series A",
-    "summary": "Architectural recreations from the Raymond Moriyama collection, including the Global Television Network studios and future landmarks.",
+    "summary": "From Scarborough's Ontario Science Centre to the Toronto Reference Library and Global Television studios, explore Raymond Moriyama's architectural legacy through lovingly recreated SimCity 4 landmarks. Series A begins with Global Television Network, Don Mills.",
     "url": "/projects/raymond-moriyama-series-a/",
     "status": "1 project in development",
-    "image": "/assets/projects/global-television/01-day---southeast.webp"
+    "image": "/assets/branding/raymond-moriyama-coverphoto.webp",
+    "image_position": "center 30%",
+    "_image_dimensions": "Cover: 1600 × 600 px preferred; supplied portrait image is 1280 × 720 px, cropped responsively. Keep title out of the image."
   }
 ]
