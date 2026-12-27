@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "globaltv-logo.webp",
+    "caption": "The original “Big G” — Global Television Network's first identity. A monumental version of the emblem was displayed in marble near the front-lobby newsroom.",
+    "credit": "Archival logo supplied for the collection",
+    "type": "logo",
+    "src": "/assets/projects/global-television/history/globaltv-logo.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  },
+  {
+    "filename": "globaltv-barbergreene-80s.webp",
+    "caption": "81 Barber Greene Road in the mid-1980s, during an era when television stations still signed off overnight.",
+    "credit": "Historical still supplied for the collection",
+    "type": "archive",
+    "src": "/assets/projects/global-television/history/globaltv-barbergreene-80s.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  },
+  {
+    "filename": "globaltv-presentday-googlemaps.webp",
+    "caption": "A contemporary aerial view of the Global campus at 81 Barber Greene Road. The neighbouring building housed administrative and other office functions, with later additions.",
+    "credit": "Google Maps aerial screenshot supplied for reference",
+    "type": "reference",
+    "src": "/assets/projects/global-television/history/globaltv-presentday-googlemaps.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  },
+  {
+    "filename": "globaltv-presentday-streetview.webp",
+    "caption": "The front entrance in July 2018. The familiar curved awning survives as a recognizable feature of the Barber Greene complex.",
+    "credit": "Google Street View, July 2018",
+    "type": "reference",
+    "src": "/assets/projects/global-television/history/globaltv-presentday-streetview.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  },
+  {
+    "filename": "globaltv-monumentsign.webp",
+    "caption": "The Barber Greene Road monument sign displaying Global's later identity, with the site's flagpoles and landscaped frontage.",
+    "credit": "Google Street View screenshot supplied for reference",
+    "type": "reference",
+    "src": "/assets/projects/global-television/history/globaltv-monumentsign.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  },
+  {
+    "filename": "globaltv-currentlogo.webp",
+    "caption": "Global's modern red-chevron identity, introduced after the original Big G era. The network is operated by Corus Entertainment.",
+    "credit": "Contemporary Global logo supplied for reference",
+    "type": "logo",
+    "src": "/assets/projects/global-television/history/globaltv-currentlogo.webp",
+    "_image_dimensions": "Use original aspect ratio; archive thumbnail displays at up to 205 × 160 px, full image in lightbox."
+  }
+]
