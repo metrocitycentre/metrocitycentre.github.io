@@ -347,3 +347,39 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 .moriyama-projects .photo-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:750px){.moriyama-biography{grid-template-columns:1fr;gap:18px}.moriyama-portrait img{max-height:380px}.moriyama-section-heading{display:block}.moriyama-projects .photo-collection-grid{grid-template-columns:1fr}}
 @media(max-width:500px){.moriyama-hero{min-height:310px}.moriyama-hero-inner{padding:30px 0}.moriyama-biography{padding:15px}.moriyama-story{padding:23px 20px}}
+
+
+/* Collection page refinements */
+.moriyama-hero{background-image:linear-gradient(90deg,rgba(4,23,43,.92),rgba(5,35,61,.66) 65%,rgba(5,35,61,.3)),url('/assets/branding/raymond-moriyama-coverphoto.webp');background-position:center,center 37%}
+.moriyama-hero-inner{width:min(1150px,calc(100% - 44px));margin-inline:auto}
+.moriyama-hero h1{max-width:900px}
+.moriyama-portrait img{aspect-ratio:4/3;object-position:center 45%}
+.photo-collection-visual .collection-cover-link{position:absolute;inset:0;z-index:2;display:block}
+.photo-collection-visual:has(.collection-cover-link):hover img{transform:scale(1.035)}
+.photo-collection-visual img{transition:transform .3s}
+.photo-collection-visual .collection-cover-link:focus-visible{outline:4px solid #73d34e;outline-offset:-5px}
+.global-history,.global-archives{margin:30px 0;padding:27px 31px;background:white;border:1px solid #dce7ef;border-radius:9px}
+.global-history h2,.global-archives h2{color:#092e51;margin:8px 0 15px}
+.global-history p,.global-archives p{line-height:1.8;color:#435d70}
+.history-sources{font-size:.83rem;border-top:1px solid #dce7ef;padding-top:14px}
+.project-gallery[data-gallery]{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.project-gallery .gallery-item{position:relative}
+.project-gallery .gallery-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.project-gallery .gallery-item figcaption{font-size:.78rem;padding:9px 10px}
+.gallery-open{position:absolute;inset:0;border:0;background:transparent;cursor:zoom-in}
+.gallery-open:focus-visible{outline:3px solid #008cff;outline-offset:-3px}
+.gallery-awaiting{background:#eaf3f9;padding:15px;border-left:4px solid var(--green)}
+.global-lightbox{width:min(1100px,calc(100vw - 24px));max-width:none;max-height:95dvh;padding:0;border:0;border-radius:9px;background:#061a30;color:white;box-shadow:0 22px 80px #0009}
+.global-lightbox::backdrop{background:#020c18dc}
+.global-lightbox-shell{position:relative;display:flex;align-items:center;justify-content:center;padding:45px 65px 18px;min-height:260px}
+.global-lightbox figure{margin:0;min-width:0;text-align:center}
+.global-lightbox figure img{display:block;max-width:100%;max-height:calc(95dvh - 115px);object-fit:contain;margin:auto}
+.global-lightbox figcaption{padding:13px 0;font-size:.9rem;color:#d7e7f2}
+.global-lightbox button{position:absolute;border:1px solid #ffffff66;border-radius:50%;background:#123e61e8;color:white;cursor:pointer;width:40px;height:40px;font-size:1.7rem;line-height:1}
+.global-lightbox-close{top:9px;right:10px}
+.global-lightbox-prev{left:12px}
+.global-lightbox-next{right:12px}
+.download-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:25px;margin:28px 0;padding:20px;background:#fff;border:1px solid #dce7ef;border-radius:9px}
+.download-feature img{width:100%;object-fit:cover;border-radius:6px}
+.download-feature p{line-height:1.7}
+@media(max-width:700px){.global-lightbox-shell{padding:52px 40px 12px}.global-lightbox button{width:33px;height:33px}.global-lightbox-prev{left:3px}.global-lightbox-next{right:3px}.download-feature{grid-template-columns:1fr}.global-history,.global-archives{padding:20px}}
