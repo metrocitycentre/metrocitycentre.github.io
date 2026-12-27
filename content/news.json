@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Global Television Network BAT reaches v0.1.5 RC5",
+    "type": "Building collection · Development update",
+    "image": "/assets/projects/global-television/01-day---southeast.webp",
+    "summary": "The Raymond Moriyama Collection’s Global Television Network landmark has reached release candidate v0.1.5 RC5. The 11 × 11 tile Don Mills studios recreation features historic architecture, broadcast vehicles, custom grounds and planned MaxisNite and DarkNite editions. Final validation and packaging continue; the BAT is not yet available to download.",
+    "url": "/projects/global-television/"
+  },
+  {
     "date": "2026-12-22",
     "title": "SC4 Icon Studio v0.4.0 RC1 — first public test release",
     "type": "Software release",
