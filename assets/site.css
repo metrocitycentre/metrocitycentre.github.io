@@ -318,3 +318,32 @@ body>.footer{margin-top:auto;flex-shrink:0;background:#082750;border-top:4px sol
 .issue-list-status{justify-self:start;white-space:nowrap;padding:5px 9px;font-size:.76rem}
 .issue-list-status .ticket-status-logo{width:17px;height:17px}
 @media(max-width:650px){.issue-table-row{grid-template-columns:1fr}.issue-list-status{order:3}}
+
+
+/* Raymond Moriyama Collection — architectural heritage feature */
+.moriyama-page{background:#f2f6f9}
+.moriyama-hero{position:relative;min-height:350px;display:flex;align-items:end;background:linear-gradient(90deg,rgba(4,23,43,.94),rgba(5,35,61,.65) 62%,rgba(5,35,61,.28)),url('/assets/projects/global-television/01-day---southeast.webp') center 45%/cover no-repeat;border-bottom:4px solid var(--green)}
+.moriyama-hero-inner{width:100%;padding:44px 0 48px;color:white}
+.moriyama-back{display:inline-block;color:#b5e2f7;font-size:.84rem;font-weight:750;margin-bottom:34px}
+.moriyama-kicker,.moriyama-eyebrow{display:block;font-size:.74rem;letter-spacing:.16em;font-weight:850;text-transform:uppercase;color:#1688bf}
+.moriyama-kicker{color:#a9e0f7}
+.moriyama-hero h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.06;letter-spacing:-.04em;margin:12px 0 16px;color:#fff}
+.moriyama-hero h1 span{color:#d7ecf6}
+.moriyama-hero p{font-size:1.06rem;max-width:640px;color:#e0edf5;margin:0}
+.moriyama-content{padding-top:43px;padding-bottom:65px}
+.moriyama-biography{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.4fr);gap:36px;align-items:start;background:white;border:1px solid #dce7ef;border-radius:10px;padding:25px;box-shadow:0 12px 32px #092e5112}
+.moriyama-portrait{margin:0;background:#e8eef2;border-radius:6px;overflow:hidden}
+.moriyama-portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;filter:grayscale(100%)}
+.moriyama-portrait p{padding:12px 14px;margin:0;font-size:.73rem;color:#5a7284}
+.moriyama-bio-copy{padding:8px 4px}
+.moriyama-bio-copy h2,.moriyama-story h2,.moriyama-projects h2{font-size:clamp(1.6rem,3vw,2.3rem);color:#092e51;margin:9px 0 19px}
+.moriyama-bio-copy h2 small{font-size:.58em;color:#5b7688;white-space:nowrap}
+.moriyama-bio-copy p,.moriyama-story p{color:#4d6477;font-size:1rem;line-height:1.8;margin:0 0 16px}
+.moriyama-story{margin:32px 0 40px;padding:29px 34px;background:#e9f2f8;border-left:5px solid var(--green);border-radius:0 9px 9px 0}
+.moriyama-story p:last-child{margin-bottom:0}
+.moriyama-section-heading{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:20px;border-bottom:1px solid #c9dbe6}
+.moriyama-section-heading h2{margin-bottom:15px}
+.moriyama-section-heading>p{max-width:310px;font-size:.87rem;color:#60788b}
+.moriyama-projects .photo-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:750px){.moriyama-biography{grid-template-columns:1fr;gap:18px}.moriyama-portrait img{max-height:380px}.moriyama-section-heading{display:block}.moriyama-projects .photo-collection-grid{grid-template-columns:1fr}}
+@media(max-width:500px){.moriyama-hero{min-height:310px}.moriyama-hero-inner{padding:30px 0}.moriyama-biography{padding:15px}.moriyama-story{padding:23px 20px}}
